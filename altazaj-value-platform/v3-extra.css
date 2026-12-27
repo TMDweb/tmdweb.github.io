@@ -235,3 +235,14 @@ table.tmd.big td.k { font-size: 21px; white-space: nowrap; }
 .quad.three { grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr; top: 210px; bottom: 130px; }
 .quad.three .q h4 { font-size: 25px; }
 .quad.three .q p { font-size: 18px; }
+
+/* final: option 1 fixed upgrade */
+.upg { position: absolute; top: 176px; left: 64px; right: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; direction: rtl; }
+.upg .u { background: #f0f2f9; border-right: 4px solid #fcbf2c; padding: 12px 18px; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px; text-align: right; }
+.upg .u .n { font-size: 20px; font-weight: 700; color: #0C0E1D; }
+.upg .u .p { font-size: 34px; font-weight: 700; color: #29366C; grid-row: span 2; direction: ltr; }
+.upg .u .s { font-size: 14px; color: #2f3e75; }
+.mgrid.g43 { grid-template-columns: repeat(8, 1fr); gap: 14px; }
+.mgrid.g43 .mcard { grid-column: span 2; }
+.mgrid.g43 .mcard:nth-child(5) { grid-column: 2 / span 2; }
+.mgrid.g43 .mcard img { height: 146px; }
